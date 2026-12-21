@@ -1,5 +1,7 @@
 # 微博 MCP | Weibo MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-devinchen2014-weibo-mcp-b60656d9/badge.svg)](https://www.tensorblock.co/mcp/servers/github-devinchen2014-weibo-mcp-b60656d9)
+
 LobeHub 用户请使用 [LobeHub setup / 接入说明](LOBEHUB.md)，包含专属官网入口、认证和来源配置。
 
 This public repository provides public connection docs and MCP metadata for a hosted 微博 MCP / Weibo MCP service by SocialDataX.
